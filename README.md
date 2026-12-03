@@ -8,15 +8,10 @@
     <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge" alt="Assembly">
   </p>
 
-  <!-- НОВЫЙ БЛОК: ОС, редакторы и AI-инструменты -->
+  <!-- НОВЫЙ БЛОК: только иконки Linux и Windows 11, без текста -->
   <p>
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-    <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code">
-    <img src="https://img.shields.io/badge/Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11">
-    <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini">
-    <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex">
-    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
-    <img src="https://img.shields.io/badge/Made%20by%20Me-000000?style=for-the-badge&logo=github&logoColor=white" alt="Made by Me">
+    <img src="https://img.shields.io/badge/-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+    <img src="https://img.shields.io/badge/-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11">
   </p>
 </div>
 
