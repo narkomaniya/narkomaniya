@@ -8,11 +8,8 @@
     <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge" alt="Assembly">
   </p>
 
-  <!-- НОВЫЙ БЛОК: только иконки Linux и Windows 11, без текста -->
-  <p>
-    <img src="https://img.shields.io/badge/-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-    <img src="https://img.shields.io/badge/-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11">
-  </p>
+  <!-- Linux и Windows 11 в стиле skillicons (чистые логотипы без фона) -->
+  <a><img src="https://skillicons.dev/icons?i=linux,windows&perline=2" alt="Linux, Windows 11"></a>
 </div>
 
 ---
