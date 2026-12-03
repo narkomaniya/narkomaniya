@@ -8,8 +8,11 @@
     <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge" alt="Assembly">
   </p>
 
-  <!-- Linux и Windows 11 в стиле skillicons (чистые логотипы без фона) -->
-  <a><img src="https://skillicons.dev/icons?i=linux,windows&perline=2" alt="Linux, Windows 11"></a>
+  <!-- Linux остаётся в стиле skillicons; Windows 11 использует отдельный SVG, без текста, без фона -->
+  <p>
+    <img src="https://skillicons.dev/icons?i=linux" alt="Linux" height="48">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" alt="Windows 11" height="48">
+  </p>
 </div>
 
 ---
