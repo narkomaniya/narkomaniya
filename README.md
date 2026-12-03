@@ -1,19 +1,19 @@
-<div align="center">
-  <img src="banner.svg" alt="drug addict — github profile banner" width="100%">
+<p>
+  <!-- Linux -->
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <!-- VS Code -->
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code">
+  <!-- Windows 11 (Simple Icons удалили этот логотип из Shields, поэтому используем кастомный цвет и текст) -->
+  <img src="https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=Windows%2011&logoColor=white" alt="Windows 11">
+</p>
 
-  <a><img src="https://skillicons.dev/icons?i=js,ts,bash,py,cs,c,cpp,rust,java,go,swift,kotlin,lua,php&perline=7" alt="langs: JavaScript, TypeScript, Bash, Python, C#, C, C++, Rust, Java, Go, Swift, Kotlin, Lua, PHP"></a>
-
-  <p>
-    <img src="https://img.shields.io/badge/Brainfuck-2E3440?style=for-the-badge" alt="Brainfuck">
-    <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge" alt="Assembly">
-  </p>
-</div>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/narkomaniya/narkomaniya/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/narkomaniya/narkomaniya/output/github-contribution-grid-snake.gif" />
-</picture>
-
----
+<p>
+  <!-- Google Gemini -->
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white" alt="Google Gemini">
+  <!-- OpenAI Codex (Shields может не иметь прямого логотипа, используем OpenAI) -->
+  <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex">
+  <!-- Claude -->
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
+  <!-- Твой личный значок / "сам делаю" (замени текст и цвет по вкусу) -->
+  <img src="https://img.shields.io/badge/Made%20by%20Me-000000?style=for-the-badge&logo=github&logoColor=white" alt="Made by Me">
+</p>
